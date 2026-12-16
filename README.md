@@ -13,7 +13,7 @@ O objetivo deste projeto é desenvolver uma página simples que pode servir como
 
 ## Executando o projeto
 
-Abra o arquivo `index.html` em um navegador ou utilize o Live Server no VS Code.
+Acesse [index.html](https://andre-dev-2021.github.io/landing-page/)` em um navegador ou utilize o Live Server no VS Code.
 
 ## Páginas
 
